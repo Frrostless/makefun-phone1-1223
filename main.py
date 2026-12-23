@@ -8,6 +8,7 @@ the phone's own voice, excusing itself for dying at 1% battery.
 Champion version, warning-ledger cluster: nine ignored warnings
 make this the tenth, with one percent left and no mercy in
 reserve. The count itself is the excuse.
+Validation asserts the 140-character single-line gate before writing.
 """
 
 import os
