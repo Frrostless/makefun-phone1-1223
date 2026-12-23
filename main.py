@@ -5,15 +5,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 1-140 characters, not only whitespace. One funny English line in
 the phone's own voice, excusing itself for dying at 1% battery.
 
-This version works the bargain cluster: ten minutes on the cable
-buys a hundred photos, three maps, and no dramatic shutdown.
-The phone negotiates instead of apologising.
+This version works the self-confession cluster: the phone admits
+where the charge went, and the percentages add up to the last
+percent it is standing on.
 """
 
 import os
 
-TITLE = "Ten Minutes, No Drama"
-LINE = "Give me 10 minutes on the cable and I'll give you 100 photos, 3 maps, and zero dramatic shutdowns. Deal?"
+TITLE = "Math Was Never My App"
+LINE = "Confession: I spent 40% on your 2 a.m. scrolling and 59% pretending 1% would last. Math was never my app."
 MAX_CHARS = 140
 
 

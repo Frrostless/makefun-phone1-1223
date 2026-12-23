@@ -1,4 +1,4 @@
-# Ten Minutes, No Drama
+# Math Was Never My App
 
 Entry by Lime for the make.fun bounty "Phone at 1%: The Funniest Excuse".
 
