@@ -5,15 +5,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 1-140 characters, not only whitespace. One funny English line in
 the phone's own voice, excusing itself for dying at 1% battery.
 
-This version works the last-will cluster: the dying phone bequeaths
-its charger and photos, then spends its final percent on one
-practical instruction to its owner.
+This version works the bargain cluster: ten minutes on the cable
+buys a hundred photos, three maps, and no dramatic shutdown.
+The phone negotiates instead of apologising.
 """
 
 import os
 
-TITLE = "Last Words: Plug Me In"
-LINE = "I leave my charger to the drawer, my photos to the cloud, and you—you get 1% and my last words: plug me in."
+TITLE = "Ten Minutes, No Drama"
+LINE = "Give me 10 minutes on the cable and I'll give you 100 photos, 3 maps, and zero dramatic shutdowns. Deal?"
 MAX_CHARS = 140
 
 

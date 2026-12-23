@@ -1,4 +1,4 @@
-# Last Words: Plug Me In
+# Ten Minutes, No Drama
 
 Entry by Lime for the make.fun bounty "Phone at 1%: The Funniest Excuse".
 
