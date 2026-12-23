@@ -1,4 +1,4 @@
-# Math Was Never My App
+# Warning 10: Last Call
 
 Entry by Lime for the make.fun bounty "Phone at 1%: The Funniest Excuse".
 

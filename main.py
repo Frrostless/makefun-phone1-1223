@@ -5,15 +5,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 1-140 characters, not only whitespace. One funny English line in
 the phone's own voice, excusing itself for dying at 1% battery.
 
-This version works the self-confession cluster: the phone admits
-where the charge went, and the percentages add up to the last
-percent it is standing on.
+Champion version, warning-ledger cluster: nine ignored warnings
+make this the tenth, with one percent left and no mercy in
+reserve. The count itself is the excuse.
 """
 
 import os
 
-TITLE = "Math Was Never My App"
-LINE = "Confession: I spent 40% on your 2 a.m. scrolling and 59% pretending 1% would last. Math was never my app."
+TITLE = "Warning 10: Last Call"
+LINE = "You ignored 9 low-battery warnings; warning 10 is this: 1% left, 0 bars of mercy. Label: last call."
 MAX_CHARS = 140
 
 
